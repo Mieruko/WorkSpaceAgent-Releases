@@ -23,10 +23,12 @@ A 46-second introduction to WorkSpaceAgent. Click the animated preview to open t
 
 ## Download
 
-> [!IMPORTANT]
-> The unsigned 0.1.0 installer predates the security fixes in 0.1.5. For the updated version, [build from source](https://github.com/Mieruko/WorkSpaceAgent#get-started) or use the [Vietnamese guide](https://github.com/Mieruko/WorkSpaceAgent/blob/main/README.vi.md).
+**[WorkSpaceAgent 0.1.5 for Windows x64](https://github.com/Mieruko/WorkSpaceAgent-Releases/releases/download/v0.1.5/WorkSpaceAgent-0.1.5-win-x64.exe)** · [Release notes](https://github.com/Mieruko/WorkSpaceAgent-Releases/releases/tag/v0.1.5) · [SHA-256](https://github.com/Mieruko/WorkSpaceAgent-Releases/releases/download/v0.1.5/SHA256SUMS.txt) · [Application source](https://github.com/Mieruko/WorkSpaceAgent-Releases/releases/download/v0.1.5/WorkSpaceAgent-0.1.5-source.zip)
 
-Download the Windows x64 installer from [Releases](https://github.com/Mieruko/WorkSpaceAgent-Releases/releases/latest).
+This update gives each terminal pane its own MCP credential and keeps permissions separate for new Codex profiles. Review the permissions of existing profiles in **Accounts** after updating.
+
+> [!IMPORTANT]
+> The Windows installer and app are **unsigned**. Windows may show an unknown publisher warning. Verify the SHA-256 before installing.
 
 ## Requirements
 
@@ -36,15 +38,21 @@ Download the Windows x64 installer from [Releases](https://github.com/Mieruko/Wo
 
 ## Install
 
-Run `WorkSpaceAgent-Setup-0.1.0-x64.exe`. The installer installs the app for the current Windows user. Version 0.1.0 is not digitally signed.
-
-Personal workspaces, accounts, sessions and Memory notes are not included in the installer.
-
-To verify a download, compare its SHA-256 hash with the `SHA256SUMS.txt` release attachment:
+Open PowerShell in the download folder and run the following command.
 
 ```powershell
-Get-FileHash .\WorkSpaceAgent-Setup-0.1.0-x64.exe -Algorithm SHA256
+Get-FileHash .\WorkSpaceAgent-0.1.5-win-x64.exe -Algorithm SHA256
 ```
+
+Expected SHA-256 for the Windows installer
+
+```text
+2bf2f68882dd1b7b6925b000bf5bdeaeb0bf9981d14d28d1f0f63c426d932de4
+```
+
+If the hash differs, stop and check the download. Once it matches, save your work, close WorkSpaceAgent and run `WorkSpaceAgent-0.1.5-win-x64.exe`. The installer sets up the app for the current Windows user.
+
+Personal workspaces, accounts, sessions and Memory notes are not included in the installer.
 
 ## Feedback
 
