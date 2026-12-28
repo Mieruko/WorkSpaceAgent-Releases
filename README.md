@@ -9,7 +9,7 @@
 
 Windows desktop app for running Claude Code, Codex, Antigravity and shell terminals side by side, with task boards, shared project memory, scheduled routines and Swarm coordination.
 
-This repository distributes Windows installers and release notes. WorkSpaceAgent is open source under the MIT license.
+This repository distributes Windows installers and release notes. The [current source](https://github.com/Mieruko/WorkSpaceAgent) is available under the [PolyForm Noncommercial License 1.0.0](https://github.com/Mieruko/WorkSpaceAgent/blob/main/LICENSE). Check the terms shipped with older releases separately.
 
 [Source code and build instructions](https://github.com/Mieruko/WorkSpaceAgent) · [Hướng dẫn tiếng Việt](https://github.com/Mieruko/WorkSpaceAgent/blob/main/README.vi.md) · [First project](https://github.com/Mieruko/WorkSpaceAgent#first-project)
 
