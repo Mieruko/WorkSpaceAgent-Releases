@@ -23,6 +23,9 @@ A 46-second introduction to WorkSpaceAgent. Click the animated preview to open t
 
 ## Download
 
+> [!IMPORTANT]
+> The unsigned 0.1.0 installer predates the security fixes in 0.1.5. For the updated version, [build from source](https://github.com/Mieruko/WorkSpaceAgent#get-started) or use the [Vietnamese guide](https://github.com/Mieruko/WorkSpaceAgent/blob/main/README.vi.md).
+
 Download the Windows x64 installer from [Releases](https://github.com/Mieruko/WorkSpaceAgent-Releases/releases/latest).
 
 ## Requirements
